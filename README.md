@@ -1,2 +1,1 @@
-# save-garage-codex
-Starter html of a few of the community modded cars
+Upload the contents of this folder to a public GitHub repository, then enable Pages from Settings → Pages → Deploy from a branch → main / root. Review redistribution permissions and remove private screenshots or saves before publishing. All code and save compatibility is unverified. No server required.
