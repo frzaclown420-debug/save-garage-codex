@@ -20,6 +20,43 @@
   object-fit: contain;
 }
 
+.gallery.fallback-gallery {
+  position: relative;
+  min-height: 245px;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery.fallback-gallery a {
+  width: 100%;
+  min-height: 245px;
+  max-height: 245px;
+}
+
+.gallery.fallback-gallery img {
+  width: 100%;
+  height: 245px;
+  max-height: 245px;
+  object-fit: contain;
+}
+
+.fallback-label {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  max-width: calc(100% - 24px);
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, .24);
+  border-radius: 6px;
+  background: rgba(7, 10, 15, .82);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: right;
+  pointer-events: none;
+}
+
 .image-lightbox {
   width: min(96vw, 1500px);
   max-width: none;

@@ -2,22 +2,29 @@
 
 ## Scope
 
-`SaveGarage-Codex-v1.4.zip` and a full original Codex source archive were not present in the checkout. The available `Codex-GitHub-Pages.zip` is a prior GitHub Pages export (78 top-level entries, with five nested save ZIPs); it contains the same website and local image set, not the original Discord message export/attachments. It is preserved unchanged (SHA-256: `9a7d50824ffd992aec0fcf850902c18da4ac22c037e23288d821aeba5cb0bc82`). All available nested save ZIPs were listed and inspected. No additional game screenshots were recovered; the two `sce_sys/icon0.png` files are identical generic GTA promotional art, not save-specific screenshots, so they were not assigned.
+`SaveGarage-Codex-v1.4.zip` and a full original Codex source archive were not present in the checkout. The available `Codex-GitHub-Pages.zip` is a prior GitHub Pages export (78 top-level entries, with five nested save ZIPs); it contains the prior website and local image set, not the original Discord message export/attachments. It is preserved unchanged (SHA-256: `9a7d50824ffd992aec0fcf850902c18da4ac22c037e23288d821aeba5cb0bc82`). The supplied `Codex-Patch-under-25MB.zip` was used for the remaining updates. It adds 16 prepared preview images and one GTA 6 generic save-cover fallback. The Mandy archive is absent from both the patch and existing download files, so Mandy remains review-only with no download link. The two patch save archives whose filenames end in `2` hash-identically to their existing downloads and were not duplicated.
 
-The supplied Page export inventory is 61 WebP gallery images and two PNG save-bundle icons. The 61 WebP images are tracked in this repository. The website contains 69 cards. Existing article image links are treated as the association evidence; no nearby file was guessed onto a different card. There are four Saliival save cards with screenshots already attached in the original HTML: Kodak Black & Roxy, Cal & Andy, Red Hulk & Vicky, and Modded Alien. Those original images remain attached and are now in a full-resolution multi-image viewer.
+The prior Page export contains 61 WebP gallery images and two PNG save-bundle icons. The updated catalog has 78 WebP media assets (including the generic cover) and 82 cards. Existing article image links and the patch manifest are treated as association evidence; no nearby file was guessed onto a different card. Patch screenshots were merged into the existing Cal & Andy and Modded Alien cards; new cards were added for Chrome Heart, Skeleton, N.O.O.S.E., Mandy, and the nine vehicle entries. Generic cover art is labeled as such and is not represented as a gameplay screenshot. The original images remain in their galleries and use the full-resolution multi-image viewer.
 
 Official code validation used `NotHGM/save-garage` at revision `4113549e9ddccd00e7b3485b0cc9c280ce18aa3a`: SGV2 via `engine/vehicleshare.py`, SG2 via `engine/outfitshare.py`. Decoder-valid does not mean tested in-game. Story save binaries are not share-code formats and are not decoder-validated.
 
 ## Summary
 
-- Cards audited: 69 (vehicles, outfits, story saves).
-- Existing image references: 61 distinct paths; broken local image/download references: 0.
+- Cards audited: 82 (vehicles, outfits, story saves).
+- Image references: 78 distinct WebP paths; broken local image/download references: 0.
 - Decoder-valid codes: 12 SGV2 vehicle, 3 SG2 outfit; rejected: 0.
 - Officially valid vehicle JSON exports: 5.
 - No code was fabricated or reconstructed from a screenshot during this pass.
 - Live Pages/CDN checks are blocked in this environment: `frzaclown420-debug.github.io` fails DNS resolution. Although the GitHub repository API lists the referenced media/files, HTTP 200 responses from the deployed site could not be verified.
 
-## Per-entry findings
+## Update pack reconciliation
+
+- Added three new downloadable saves: Chrome Heart, Modded Skeleton, and N.O.O.S.E. Outfit — Chapter 3. The RAR contents and save compatibility remain unverified.
+- Added four save cards total, including Mandy as review-only with no archive or fabricated download link. The generic GTA 6 fallback is used for all six saves without a genuine matching preview; it is visibly identified as generic cover art.
+- Added nine vehicle cards: Coquette 64 Air Ride, Intruder VIP, Sandking Roadtruck v1.0, Big Gun Caracara 4x4, Tow Truck Marshal, Greta, Tipper Truck, Stanced Coquette, and Silver Spritz. Screenshot-derived codes remain unvalidated; incomplete or retracted code is not published as downloadable content. Silver Spritz remains review-only because no matching vehicle preview was supplied.
+- The Cal & Andy and Modded Alien patch archives have identical SHA-256 hashes to their existing downloads. Their patch previews were added to the existing cards without duplicate archive links.
+
+## Prior page export per-entry findings (69 cards)
 
 | # | Entry | Type / current state | Assigned image(s) | Download | Original source | Code validation | Unresolved issues |
 |---:|---|---|---|---|---|---|---|
@@ -77,9 +84,9 @@ Official code validation used `NotHGM/save-garage` at revision `4113549e9ddccd00
 | 54 | V1 Contender — white lifted trail pickup | vehicle / Code unvalidated | media/53-0.webp (present) | — | https://discord.com/channels/1577318281344323727/1586313453784670269/1586313646022336522 | SGV2 decoder valid (Contender); in-game test not performed | No missing image/file path detected; only the decoder result is not proof of in-game behavior. |
 | 55 | Tan extreme rock crawler — model unconfirmed | vehicle / Code unvalidated | media/54-0.webp (present) | — | https://discord.com/channels/1577318281344323727/1586313453784670269/1586313510403440690 | SGV2 decoder valid ('95 Hellion); in-game test not performed | No missing image/file path detected; only the decoder result is not proof of in-game behavior. |
 | 56 | Kodak Black & Roxy — 100% story | save / Download included | media/55-0.webp (present) | files/Modded Kodak Black und Roxy Save by Saliival.zip (file present; game compatibility not validated) | — | — | Screenshot is in the existing card but message URL is not included. |
-| 57 | Cal & Andy — 100% | save / Download included | media/56-0.webp (present) | files/Modded Cal und Andy by Saliival.zip (file present; game compatibility not validated) | — | — | Screenshot is in the existing card but message URL is not included. |
+| 57 | Cal & Andy — 100% | save / Download included | media/56-0.webp, media/cal-andy-1.webp (present) | files/Modded Cal und Andy by Saliival.zip (file present; game compatibility not validated) | — | — | Source message URL is not included. |
 | 58 | Red Hulk & Vicky — 100% | save / Download included | media/57-0.webp (present) | files/Red Hulk und Vicky by Saliival.zip (file present; game compatibility not validated) | — | — | Screenshot is in the existing card but message URL is not included. |
-| 59 | Modded Alien — Jason & Lucia | save / Download included | media/58-0.webp (present) | files/Modded Alien by Saliival.zip (file present; game compatibility not validated) | — | — | Screenshot is in the existing card but message URL is not included. |
+| 59 | Modded Alien — Jason & Lucia | save / Download included | media/58-0.webp, media/alien-1.webp (present) | files/Modded Alien by Saliival.zip (file present; game compatibility not validated) | — | — | Source message URL is not included. |
 | 60 | Saliival’s Modded Save — completed story | save / Download included | — | files/sdimg_SAVEDATASARC0002 (1) (file present; game compatibility not validated) | — | — | No matching image found in supplied files.; Download retained; provide a matching original screenshot/attachment. |
 | 61 | Advan rusted street sedan | vehicle / Preview only • code unavailable | media/60-0.webp (present) | — | — | — | Reference-only; no compatible code or download. |
 | 62 | Zurrusso off-road | vehicle / Preview only • code unavailable | media/61-0.webp (present) | — | — | — | Reference-only; no compatible code or download. |
@@ -93,10 +100,12 @@ Official code validation used `NotHGM/save-garage` at revision `4113549e9ddccd00
 
 ## Images still needed
 
-No matching screenshot is present in the supplied export for these existing downloadable cards; their downloads remain in place:
+The fallback covers below are generic art, not matching gameplay/build screenshots. No matching screenshot is present for these cards:
 
 - Vehicles: 80 Impaler CH9 14B, Cavalcade XL, Gauntlet Hellfire, Rebla GTS HC5 40Z, and V-STR SAV GAR. Please provide the original vehicle screenshots and their source-message/attachment context for each build.
 - Story saves: Clean Chapter 2 start — What’s in the Bag (linked message `1585200440570814464`), Mr. Mangrove — 100% and Normal Alien — 100% (linked channel `1583489767864008744`; exact post/attachment IDs needed), Demon Lord & Demon Girl (linked channel `1582110160548139161`; exact post/attachment ID needed), and Saliival’s Modded Save — completed story (no message URL in the card). Please provide each original save preview screenshot or Discord attachment, ideally with the matching post link.
+- Mandy remains held for review: provide its omitted save archive and any matching preview/completion information before publishing a download.
+- Silver Spritz has no matching vehicle preview; its SGV1 text remains unvalidated and is not downloadable.
 - The four Saliival story cards that already have matching images are not missing image files: Kodak Black & Roxy (`media/55-0.webp`), Cal & Andy (`media/56-0.webp`), Red Hulk & Vicky (`media/57-0.webp`), Modded Alien (`media/58-0.webp`). Their source message IDs were not included with those card records; supply the original posts if provenance needs exact message-level links.
 
 For the two `.zip` save bundles that contain `sce_sys/icon0.png`, the embedded image is generic GTA promotional splash art, not a save screenshot. It is deliberately excluded. No screenshot panels were split; all available screenshots remain whole and uncropped.
